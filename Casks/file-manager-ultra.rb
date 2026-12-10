@@ -1,6 +1,6 @@
 cask "file-manager-ultra" do
-  version "0.4.5"
-  sha256 "9159a07907acf4ccdcb19716d5e6230bc6a5a5b2e25ffba69672dd4eebb8e7c6"
+  version "0.4.6"
+  sha256 "6cc8ace8eb80c722ea0f1e5e9f159f4c73cce61049ad98ae1b9ed679fc9b20ae"
 
   url "https://filemanagerultra.net/downloads/#{version}/FileManagerUltra-#{version}-macos-universal.dmg"
   name "File Manager Ultra"
